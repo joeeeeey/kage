@@ -60,4 +60,4 @@ See [`docs/releasing.md`](docs/releasing.md): tag `vX.Y.Z`, build the bundle wit
 
 ## License
 
-Apache License 2.0; see [`LICENSE`](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE); see [`LICENSE`](LICENSE).
